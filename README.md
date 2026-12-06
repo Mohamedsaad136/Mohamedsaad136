@@ -31,8 +31,9 @@ I'm a Cloud DevOps Engineer passionate about Linux system administration, cloud 
 <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" width="36" height="36" /></a>&nbsp;&nbsp;
 <a href="https://www.redhat.com/en/technologies/cloud-computing/openshift" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=openshift" alt="OpenShift" title="OpenShift" width="36" height="36" /></a>&nbsp;&nbsp;
 <a href="https://nginx.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=nginx" alt="Nginx" title="Nginx" width="36" height="36" /></a>&nbsp;&nbsp;
-<a href="https://helm.sh/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/helm" alt="Helm" title="Helm" width="36" height="36" /></a>
-<a href="https://argo-cd.readthedocs.io/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/argo" alt="Argo CD" title="Argo CD" width="36" height="36" /></a>
+<a href="https://helm.sh/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/helm" alt="Helm" title="Helm" width="36" height="36" /></a>&nbsp;&nbsp;
+<a href="https://argo-cd.readthedocs.io/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/argo" alt="Argo CD" title="Argo CD" width="36" height="36" /></a>&nbsp;&nbsp;
+
 </p>
 
 </p>
