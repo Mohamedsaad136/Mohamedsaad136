@@ -23,7 +23,6 @@ I'm a Cloud DevOps Engineer passionate about Linux system administration, cloud 
 <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=html" alt="HTML" title="HTML" width="36" height="36" /></a>&nbsp;&nbsp;
 <a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=css" alt="CSS" title="CSS" width="36" height="36" /></a>&nbsp;&nbsp;
 <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" title="MySQL" width="36" height="36" /></a>&nbsp;&nbsp;
-<a href="https://www.oracle.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=oracle" alt="Oracle" title="Oracle" width="36" height="36" /></a>&nbsp;&nbsp;
 <a href="https://www.debian.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=debian" alt="Debian" title="Debian" width="36" height="36" /></a>&nbsp;&nbsp;
 <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux" width="36" height="36" /></a>&nbsp;&nbsp;
 <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=aws" alt="AWS" title="AWS" width="36" height="36" /></a>&nbsp;&nbsp;
@@ -44,9 +43,9 @@ I'm a Cloud DevOps Engineer passionate about Linux system administration, cloud 
 
 ### GitHub Stats
 <p align="left">
-  <img src="https://streak-stats.demolab.com/?user=Mohamedsaad136&theme=transparent&hide_border=true" width="90%" />
+  <img src="https://streak-stats.demolab.com/?user=Mohamedsaad136&theme=transparent&hide_border=true&v=2" width="90%" />
   <br>
-  <img src="https://github-readme-stats.shion.dev/api?username=Mohamedsaad136&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" width="90%" />
+  <img src="https://github-readme-stats.shion.dev/api?username=Mohamedsaad136&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&v=2" width="90%" />
 </p>
 
 
